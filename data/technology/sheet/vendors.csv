@@ -1,28 +1,85 @@
-Vendor,Products in our records,"System mentions in open ads (22 Oct 2026 scan, 399 roles)",EA diagram vendor layer,Basis,Confidence (H/M/L),Note
-Microsoft,Azure; Microsoft 365 / Teams / SharePoint; Power BI; Copilot; Fabric; Power Platform,63,Row 1 (shown above),Evidenced: ad mentions,M,Sum across products; one ad can name several
-SAP,ERP (ECC); S/4HANA; Business Network; Ariba; BusinessObjects; Concur (to validate),34,Row 1 (shown above),Evidenced: ad mentions; case study,M,"Business Network kept in the applications list, not shown"
-Oracle,E-Business Suite; Fusion Cloud ERP; ASCP; Hyperion; Oracle BI; OCI Exadata,31,Row 1 (shown above),Evidenced: ad mentions; case study,M,Includes 25 generic 'Oracle' ERP mentions
-Amazon Web Services,Cloud hosting; hosts Veeva Vault and Basware,18,Row 1 (shown above),"Evidenced: ad mentions; vendor sources S54, S56",M,
-Snowflake,Data platform; Streamlit,11,Row 1 (shown above),Evidenced: ad mentions,M,Danaher Enterprise Data Platform
-ADP,Payroll,7,Row 1 (shown above),Evidenced: ad mentions,M,Danaher Corporate payroll service
-Veeva Systems,Quality and regulatory content (Vault),6,Row 1 (shown above),Evidenced: ad mentions (named in Cardiff; others as examples),M,
-OneStream,"Planning, budgeting, consolidation",4,Row 1 (shown above),Evidenced: ad mentions,M,Named in every Cytiva FP&A ad
-Qlik,Qlik Sense finance reporting,15,Row 1 (shown above),Evidenced: ad mentions (in use in Kraków and Budapest),M,
-Okta,Identity and access,2,Row 1 (shown above),Evidenced: ad mentions,M,"Count is the identity total (Okta, IAM, PAM)"
-ABB,800xA process control,2,Row 1 (shown above),Evidenced: ad mentions (in use at Uppsala),M,"Replaces Emerson DeltaV, which was named only as an example"
-CrowdStrike,Endpoint security (security operations stack),9 (security stack total),"Row 1, dashed (to validate)",Partly evidenced: Danaher-wide ads list it with alternatives (S52),M,SIEM vendor not confirmed
-Boomi,Integration,1,"Row 1, dashed (to validate)",Example only (Bangalore),L,
-Basware,"Accounts payable automation, e-invoicing",0,Row 1 (shown above),"Evidenced: public source (S37, S39, S40)",H,Cytiva supplier documents
-CSC,Corptax,0,"Row 1, dashed (to validate)",Unconfirmed: own landscape map only,L,
-Salesforce,"Sales Cloud, Service Cloud, CPQ, Experience Cloud, Tableau, Quip, Informatica",28,"Row 2 (most mentioned, not shown above)",Evidenced: ad mentions; case study,M,Salesforce 22 + Tableau 5 + CPQ 1; Informatica is now part of Salesforce
-Autodesk,"AutoCAD, Inventor",13,Row 2,Evidenced: ad mentions,M,
-ServiceNow,"IT, HR, finance and AP service management",11,Row 2,Evidenced: ad mentions; public source,H,
-Google,Google Cloud,12,Row 2,Evidenced: ad mentions,M,
-Dassault Systèmes,SolidWorks; Enovia,11,Row 2,Evidenced: ad mentions,M,
-Workday,Human capital management,8,Row 2,Evidenced: ad mentions,M,
-Atlassian,"Jira, Confluence, Jira Service Management",4,Row 2,Evidenced: ad mentions,M,
-PTC,Creo; ServiceMax,4,Row 2,Evidenced: ad mentions,M,
-Rockwell Automation (partner),Figurate plant-control platform co-developed with Cytiva; PlantPAx; FactoryTalk,3,Row 2 (ecosystem partner),Evidenced: case study; news (S44),M,
-NVIDIA (partner),"AI, autonomous labs (DGX, RAPIDS, BioNeMo, Omniverse)",0,Row 2 (ecosystem partner),Evidenced: public source (S18),H,
-Centroid (partner),Moved Oracle E-Business Suite to OCI Exadata,0,Row 2 (ecosystem partner),Evidenced: case study (S14),M,Current role to confirm
-Not shown,"Smartsheet (3), Emerson DeltaV (2, examples only), AVEVA PI (not named), Honeywell TrackWise (2), MasterControl (2), Siemens, Benchmark Gensuite, HICX, Sitecore, LabVantage and others",,Not shown,,,Fewer mentions or weak evidence; see Applications and technology tab
+Vendor,Products in our records,"System mentions in open ads (22 Oct 2026 scan, 399 roles)",EA diagram vendor layer,Basis,Confidence (H/M/L),Note,"Roles naming its products (27 Nov 2026 scan, 1,512 roles, all OpCos)",Of which Cytiva + Danaher Corporate
+Microsoft,Azure; Microsoft 365 / Teams / SharePoint; Power BI; Copilot; Fabric; Power Platform; added 27 Nov: Dynamics 365; SQL Server; Azure Data Factory; Synapse / Dataverse; Defender and Sentinel; Active Directory / Entra ID; GitHub; Azure DevOps; Visual Studio; Visio; Access; Microsoft Advertising,63,Row 1 (shown above),Evidenced: ad mentions,M,Sum across products; one ad can name several,405,99
+SAP,ERP (ECC); S/4HANA; Business Network; Ariba; BusinessObjects; Concur (to validate); added 27 Nov: IBP / APO; Joule; Datasphere,34,Row 1 (shown above),Evidenced: ad mentions; case study,M,"Business Network kept in the applications list, not shown",155,44
+Oracle,E-Business Suite; Fusion Cloud ERP; ASCP; Hyperion; Oracle BI; OCI Exadata; added 27 Nov: Agile PLM; Demantra; WMS and OTM (EBS); NetSuite OpenAir; JD Edwards; Eloqua; Oracle Database,31,Row 1 (shown above),Evidenced: ad mentions; case study,M,Includes 25 generic 'Oracle' ERP mentions,111,43
+Amazon Web Services,Cloud hosting; hosts Veeva Vault and Basware; added 27 Nov: CloudFormation; Bedrock; Redshift,18,Row 1 (shown above),"Evidenced: ad mentions; vendor sources S54, S56",M,,32,15
+Snowflake,Data platform; Streamlit,11,Row 1 (shown above),Evidenced: ad mentions,M,Danaher Enterprise Data Platform,12,8
+ADP,Payroll,7,Row 1 (shown above),Evidenced: ad mentions,M,Danaher Corporate payroll service,7,7
+Veeva Systems,Quality and regulatory content (Vault),6,Row 1 (shown above),Evidenced: ad mentions (named in Cardiff; others as examples),M,,3,3
+OneStream,"Planning, budgeting, consolidation",4,Row 1 (shown above),Evidenced: ad mentions,M,Named in every Cytiva FP&A ad,9,2
+Qlik,Qlik Sense finance reporting,15,Row 1 (shown above),Evidenced: ad mentions (in use in Kraków and Budapest),M,,9,9
+Okta,Identity and access,2,Row 1 (shown above),Evidenced: ad mentions,M,"Count is the identity total (Okta, IAM, PAM)",0,0
+ABB,800xA process control,2,Row 1 (shown above),Evidenced: ad mentions (in use at Uppsala),M,"Replaces Emerson DeltaV, which was named only as an example",1,1
+CrowdStrike,Endpoint security (security operations stack),9 (security stack total),"Row 1, dashed (to validate)",Partly evidenced: Danaher-wide ads list it with alternatives (S52),M,SIEM vendor not confirmed,9,8
+Boomi,Integration,1,"Row 1, dashed (to validate)",Example only (Bangalore),L,,1,0
+Basware,"Accounts payable automation, e-invoicing",0,Row 1 (shown above),"Evidenced: public source (S37, S39, S40)",H,Cytiva supplier documents,0,0
+CSC,Corptax,0,"Row 1, dashed (to validate)",Unconfirmed: own landscape map only,L,,0,0
+Salesforce,"Sales Cloud, Service Cloud, CPQ, Experience Cloud, Tableau, Quip, Informatica; added 27 Nov: Field Service (FSL); Marketing Cloud; MuleSoft",28,"Row 2 (most mentioned, not shown above)",Evidenced: ad mentions; case study,M,Salesforce 22 + Tableau 5 + CPQ 1; Informatica is now part of Salesforce,159,32
+Autodesk,"AutoCAD, Inventor",13,Row 2,Evidenced: ad mentions,M,,15,10
+ServiceNow,"IT, HR, finance and AP service management",11,Row 2,Evidenced: ad mentions; public source,H,,8,7
+Google,Google Cloud; added 27 Nov: Analytics 4 and Tag Manager; Google Ads; SecOps (Chronicle); Looker; Wiz (acquisition),12,Row 2,Evidenced: ad mentions,M,,21,14
+Dassault Systèmes,SolidWorks; Enovia; added 27 Nov: CATIA,11,Row 2,Evidenced: ad mentions,M,,17,8
+Workday,Human capital management,8,Row 2,Evidenced: ad mentions,M,,11,10
+Atlassian,"Jira, Confluence, Jira Service Management; added 27 Nov: Bitbucket, Bamboo",4,Row 2,Evidenced: ad mentions,M,,18,4
+PTC,Creo; ServiceMax; added 27 Nov: Windchill; Kepware,4,Row 2,Evidenced: ad mentions,M,,14,2
+Rockwell Automation (partner),Figurate plant-control platform co-developed with Cytiva; PlantPAx; FactoryTalk; added 27 Nov: ControlLogix / Studio 5000,3,Row 2 (ecosystem partner),Evidenced: case study; news (S44),M,,7,3
+NVIDIA (partner),"AI, autonomous labs (DGX, RAPIDS, BioNeMo, Omniverse)",0,Row 2 (ecosystem partner),Evidenced: public source (S18),H,,0,0
+Centroid (partner),Moved Oracle E-Business Suite to OCI Exadata,0,Row 2 (ecosystem partner),Evidenced: case study (S14),M,Current role to confirm,0,0
+Adobe,Marketo; Experience Manager; Creative Cloud; Acrobat; Captivate,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: BEC LS 3, Mammotome 2, Cytiva 1, Abcam 1",7,1
+HubSpot,HubSpot CRM,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Aldevron 1,1,0
+Showpad,Sales enablement,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: LBS 2,2,0
+Seismic,Sales enablement / LMS,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Sciex 1, HemoCue 1",2,0
+Coveo,E-commerce search,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Abcam 1,1,0
+Talon.One,E-commerce promotions,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Abcam 1,1,0
+Zendesk,Customer service,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Aldevron 1,1,0
+Mekko Graphics,Market charting,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: LBS 2, LMS 1",3,0
+Miro,Online whiteboard,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: BEC Dx 1, DX Group 1",2,0
+Zoom,Video meetings,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Sciex 1, Cepheid 1, HemoCue 1",3,0
+Sparx Systems,Enterprise Architect (UML modelling),,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Sciex 2,2,0
+Synthesia,AI video for learning content,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 1,1,1
+Databricks,Data platform,,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: Cytiva 3, IDBS 2, DHR 1, Abcam 1",8,4
+Collibra,Data catalog,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: BEC Dx 1,1,0
+Atlan,Data catalog,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: BEC Dx 1,1,0
+Domo / Sisense,BI tools,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Cytiva 1,1,1
+Hitachi Vantara,Pentaho BI,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Cytiva 1,1,1
+OpenAI,"GPT models, ChatGPT, Codex (incl. via Azure OpenAI)",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: BEC Dx 3, IDBS 2, Cytiva 1, Sciex 1",8,1
+Anthropic,"Claude models, Claude Code",,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: DHR 3, BEC Dx 2, BEC LS 2, LBS 1",9,3
+Anysphere,Cursor AI code editor,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Count covers all AI coding assistants named with it. Main OpCos: DHR 3, BEC LS 2, IDBS 2, LBS 1",9,3
+HashiCorp (IBM),Terraform,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: IDBS 3, DHR 2, Abcam 2",7,2
+Docker,Containers,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: DHR 9, IDBS 3, Masimo 2, Cytiva 1",16,10
+Red Hat (IBM),"RHEL, Ansible, Satellite",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Count includes generic Linux mentions. Main OpCos: LBS 4, DHR 3, BEC LS 2, Cytiva 1",16,4
+GitLab,DevOps platform,,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: BEC Dx 1, DHR 1",2,1
+Broadcom,VMware vSphere,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: IDT 2,2,0
+Cisco,Networking; Splunk; Webex,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: DHR 6, Cytiva 1, Sciex 1, Radiometer 1",12,7
+HCL Software,BigFix patching,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+Palo Alto Networks,"Firewalls; Cortex XSIAM, XSOAR, Xpanse",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: DHR 6, Cytiva 2, Radiometer 1",9,8
+Tenable / Qualys / Rapid7,Vulnerability management,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: DHR 4, Pall 1, BEC Dx 1",6,4
+Wiz,Cloud security,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+Cribl,Security log pipeline,,Not shown,Evidenced: ad mentions,M,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+Elastic,SIEM / search,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+Proofpoint,Email security,,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: Sciex 1, DHR 1",2,1
+CyberArk,Privileged access management,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+BeyondTrust,Privileged access management,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+Delinea,Privileged access management,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: DHR 2,2,2
+Altium,PCB design,,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: BEC Dx 3, Masimo 2, MD 1",6,0
+Cadence,"OrCAD, Allegro, PSpice",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Masimo 4, BEC Dx 3, BEC LS 1, Sciex 1",9,0
+Siemens,"PCS 7, WinCC, TIA Portal; Polarion; EDA (PADS)",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan (previously listed under Not shown). Main OpCos: Cytiva 3, Radiometer 1",4,3
+Ansys (Synopsys),Simulation,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Pall 1,1,0
+SiliconExpert (Arrow),Component data,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Cytiva 1,1,1
+MathWorks,"MATLAB, Simulink",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Masimo 4, Sciex 1",5,0
+Emerson (incl. NI),"DeltaV, Syncade; LabVIEW, TestStand",,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan (DeltaV previously under Not shown). Main OpCos: Cytiva 2, Sciex 1",3,2
+Qt Group,Qt framework,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Masimo 1, LBS 1",2,0
+Minitab,Statistics,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Pall 2, BEC Dx 2, Radiometer 2, Masimo 1",9,0
+SAS / JMP,"SAS, JMP statistics",,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: BEC Dx 3, Radiometer 2, LBS 1, Aldevron 1",7,0
+IBM,"Maximo, SPSS, Cognos, DOORS",,Not shown,Evidenced: ad mentions,M,Added 27 Nov 2026 scan. Main OpCos: BEC Dx 3,3,0
+Posit,RStudio,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: LBS 1, IDBS 1, Genedata 1",3,0
+Waters / Thermo Fisher / Agilent,"Chromatography data systems (Empower, Chromeleon, OpenLab)",,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: Aldevron 1, Genedata 1",2,0
+Kinaxis,RapidResponse supply planning,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Pall 1, BEC Dx 1",2,0
+Infor,EAM,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: BEC Dx 1,1,0
+IPfolio,IP docketing,,Not shown,Evidenced: ad mentions,L,"Added 27 Nov 2026 scan. Main OpCos: DHR 1, DX Group 1, LS Group 1",3,1
+Inductive Automation,Ignition SCADA,,Not shown,Evidenced: ad mentions,M,Added 27 Nov 2026 scan. Main OpCos: Pall 1,1,0
+Omron,PLC / robotics,,Not shown,Evidenced: ad mentions,M,"Added 27 Nov 2026 scan. Main OpCos: Cytiva 1, Pall 1, Radiometer 1",3,1
+Cognex,Machine vision,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: BEC Dx 2,2,0
+TeamViewer,Remote support,,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: IDT 2,2,0
+Baidu / Alibaba / Tencent,"China-compliant LLMs (ERNIE, Qwen, Hunyuan)",,Not shown,Evidenced: ad mentions,L,Added 27 Nov 2026 scan. Main OpCos: Cytiva 1,1,1
+Not shown,"Smartsheet (3), Emerson DeltaV (2, examples only), AVEVA PI (not named), Honeywell TrackWise (2), MasterControl (2), Siemens, Benchmark Gensuite, HICX, Sitecore, LabVantage and others",,Not shown,,,Fewer mentions or weak evidence; see Applications and technology tab,,
