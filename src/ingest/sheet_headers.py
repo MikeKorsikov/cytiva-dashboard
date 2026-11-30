@@ -130,7 +130,6 @@ HEADER_MAPS: dict[str, dict[str, str]] = {
         "Domain": "domain",
         "Business functions using it": "business_functions",
         "Research status": "research_status",
-        "Ad mentions (22 Oct 2026)": "ad_mentions_22oct",
         "Likely owner or instance": "owner_instance",
         "L1 processes (hypothesis)": "l1_processes",
         "Lifecycle (assumed)": "lifecycle",
@@ -139,7 +138,6 @@ HEADER_MAPS: dict[str, dict[str, str]] = {
         "Source ID (EA prep Sources tab)": "source_id_ea",
         "EA diagram: core processes enabled (1 application per process)": "ea_core_processes",
         "EA diagram: technology layer (runs on)": "ea_technology_layer",
-        "Ad mentions (20 Nov 2026, Cytiva + Danaher Corporate)": "ad_mentions_20nov",
     },
     "clusters/sheet/clusters.csv": {
         "Fact ID": "fact_id",

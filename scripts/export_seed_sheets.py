@@ -161,7 +161,7 @@ SHEETS: dict[str, SheetConfig] = {
         tabs={
             "Applications and technology": "applications.csv",
             "Size and complexity ranking": "ranking.csv",
-            "Notes": "notes.csv",
+            # "Notes" tab removed from the sheet (Nov 2026); notes.csv kept as last exported
             "Vendors": "vendors.csv",
             "Competitors": "competitors.csv",
         },

@@ -65,7 +65,7 @@ def test_row_counts_match_the_sheet_except_rows_without_a_source(tmp_path):
     assert count["tech_gartner"] == 10
     assert count["tech_implications"] == 7
     assert count["tech_estate_evidence"] == 11  # EST-01 to EST-11; the Gap row is a note
-    assert count["tech_sources"] == 43  # S01 to S43, from the sheet
+    assert count["tech_sources"] == 44  # S01 to S44, from the sheet
     # Sheet expects 23 feeds and 9 adoption rows. Feed F23 (leads only, no URL) and ADO-09
     # (no public signal, no URL) are rejected by the source rule, so the counts are 22 and 8.
     assert count["tech_feeds"] == 22
@@ -115,7 +115,7 @@ def test_tile1_shows_only_rows_marked_yes_in_column_m(tmp_path):
 def test_tile1_rows_carry_the_tile_note(tmp_path):
     data = _data(tmp_path)
     notes = {r["id"]: r["tile_note"] for r in tm.eos_tile_rows(data, TODAY)}
-    assert notes["EOS-01"] == "Standard support; paid to 2030"
+    assert notes["EOS-01"] == "Mainstream maintenance; optional extended maintenance to 2030"
 
 
 def test_status_colour_is_against_today(tmp_path):
