@@ -1,0 +1,4 @@
+# Pin the light theme. The app styles its own colours (light background, dark text);
+# without this, viewers whose system is in dark mode get white text on the light page.
+[theme]
+base = "light"
